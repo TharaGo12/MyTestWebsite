@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Personal Website</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+        }
+
+        body{
+            font-family:Arial, Helvetica, sans-serif;
+            background:linear-gradient(135deg,#f8e8ff,#e7f2ff);
+            color:#333;
+            line-height:1.6;
+        }
+
+        header{
+            background:#6c63ff;
+            color:white;
+            text-align:center;
+            padding:70px 20px;
+        }
+
+        header h1{
+            font-size:3rem;
+            margin-bottom:10px;
+        }
+
+        header p{
+            font-size:1.2rem;
+            opacity:0.95;
+        }
+
+        nav{
+            background:white;
+            display:flex;
+            justify-content:center;
+            gap:30px;
+            padding:15px;
+            box-shadow:0 2px 8px rgba(0,0,0,0.1);
+            position:sticky;
+            top:0;
+        }
+
+        nav a{
+            text-decoration:none;
+            color:#6c63ff;
+            font-weight:bold;
+            transition:0.3s;
+        }
+
+        nav a:hover{
+            color:#ff4fa0;
+        }
+
+        .container{
+            max-width:1000px;
+            margin:auto;
+            padding:40px 20px;
+        }
+
+        section{
+            background:white;
+            margin-bottom:25px;
+            padding:30px;
+            border-radius:15px;
+            box-shadow:0 5px 15px rgba(0,0,0,0.08);
+        }
+
+        h2{
+            color:#6c63ff;
+            margin-bottom:15px;
+        }
+
+        ul{
+            padding-left:20px;
+        }
+
+        .cards{
+            display:grid;
+            grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+            gap:20px;
+        }
+
+        .card{
+            background:#f5f7ff;
+            padding:20px;
+            border-radius:12px;
+            text-align:center;
+        }
+
+        footer{
+            text-align:center;
+            background:#6c63ff;
+            color:white;
+            padding:20px;
+            margin-top:40px;
+        }
+
+        .button{
+            display:inline-block;
+            margin-top:15px;
+            padding:12px 25px;
+            background:#6c63ff;
+            color:white;
+            text-decoration:none;
+            border-radius:30px;
+            transition:0.3s;
+        }
+
+        .button:hover{
+            background:#5548d9;
+        }
+
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Hello, I'm Bavatharani 👋</h1>
+    <p>Master's Student in Business Analytics | Sydney, Australia</p>
+</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#education">Education</a>
+    <a href="#interests">Interests</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<div class="container">
+
+<section id="about">
+    <h2>About Me</h2>
+
+    <p>
+        Hi! I'm a 27-year-old Business Analytics student with a passion for
+        turning data into meaningful insights. I enjoy learning about analytics,
+        business strategy, and technology while developing practical skills for
+        solving real-world business problems.
+    </p>
+
+    <a href="#contact" class="button">Get In Touch</a>
+
+</section>
+
+<section id="education">
+
+    <h2>Education</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>🎓 Degree</h3>
+            <p>Master of Business Analytics</p>
+        </div>
+
+        <div class="card">
+            <h3>🏫 University</h3>
+            <p>MIT Sydney</p>
+        </div>
+
+        <div class="card">
+            <h3>📍 Location</h3>
+            <p>Sydney, Australia</p>
+        </div>
+
+    </div>
+
+</section>
+
+<section id="interests">
+
+    <h2>Interests</h2>
+
+    <ul>
+        <li>Business Analytics</li>
+        <li>Data Visualization</li>
+        <li>Machine Learning</li>
+        <li>Business Intelligence</li>
+        <li>SQL & Python</li>
+        <li>Continuous Learning</li>
+    </ul>
+
+</section>
+
+<section id="contact">
+
+    <h2>Contact</h2>
+
+    <p>
+        Thank you for visiting my website!
+    </p>
+
+    <p>
+        Feel free to connect with me on LinkedIn or send me an email.
+    </p>
+
+</section>
+
+</div>
+
+<footer>
+    <p>© 2026 Bavatharani | Built with HTML & CSS</p>
+</footer>
+
+</body>
+</html>
